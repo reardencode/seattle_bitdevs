@@ -1,4 +1,5 @@
 # Seattle BitDevs Socratic Seminars
+* [December 3, 2026](202612.md)
 * [October 29, 2026](202610.md)
 * [September 24, 2026](202609.md)
 * [August 27, 2026](202608.md)
